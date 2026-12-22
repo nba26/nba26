@@ -8,7 +8,7 @@ I'm a data scientist who takes machine learning projects from messy data to work
 Answers questions about companies' annual reports and cites its sources. On an 80-question test set, it answered 93% of the answerable questions correctly and declined all 12 it should refuse.
 
 **[Debt-Recovery Risk Scoring](https://github.com/nba26/debt-recovery)**
-Decides which overdue borrowers are worth contacting. On a simulated test portfolio of 1,000 clients, it cost 58% less than contacting everyone. Started during my internship at Innov4Africa.
+Decides which overdue borrowers are worth contacting. On a simulated test portfolio of 1,000 clients, it cost 58% less than contacting everyone. Started during my internship at Innov4Africa. [Live demo](https://debt-recovery-nba26.streamlit.app)
 
 ## Contact
 
